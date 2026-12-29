@@ -1,1 +1,1 @@
-password = legacy123
+legacy123
